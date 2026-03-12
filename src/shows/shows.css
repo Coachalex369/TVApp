@@ -1,19 +1,26 @@
 .shows {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  padding: 20px 0;
 }
 
 .show {
-  padding: 0 1ch;
-}
-
-.show:not(:last-child) {
-  border-right: 1px solid white;
+  display: block;
+  padding: 12px;
+  text-align: center;
+  background: #1e1e1e;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
 }
 
 .show:hover,
 .show.selected {
   cursor: pointer;
-  text-decoration: underline;
+  background: #333;
+  text-decoration: none;
 }
 
 .show-details {
@@ -25,4 +32,10 @@
   .show-details {
     grid-template-columns: minmax(30ch, auto) 1fr;
   }
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
 }
